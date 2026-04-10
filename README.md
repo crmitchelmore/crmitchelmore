@@ -1,11 +1,11 @@
 # Hi, I'm Chris.
 
-I'm a principal engineer and generalist. Most of the work I enjoy sits somewhere between platform, product, and AI: building tools, shaping systems, and sorting out the awkward bits that don't fit neatly into one box.
+I'm a principal engineer and generalist (my history has been iOS->Management->FE->Backend->Platform). Most of the work I enjoy sits somewhere between platform, product, people and AI. Building tools, shaping systems, and sorting out the awkward messy bits that don't fit anywhere neatly.
 
-I care about making engineers faster, but not by cutting corners. I'm more interested in clear interfaces, good defaults, and systems people can actually trust.
+I most like helping other engineers and builders be more productive and enjoy the work they do.
 
-At the moment I'm spending a lot of time on AI tooling and agent workflows, alongside the practical questions that come with them: safety, quality, governance, and how to use the tech without adding noise or theatre.
+At the moment I'm spending most of my time exploring new tools, approaches and workflows in AI engineering.
 
-On here I'm mostly building Just Speak to It, Pasta, Tally, and Co-Task MCP.
+I've put some of my experiments in to open source projects. These I really just built for me, but might be useful to you too :) [Just Speak to It](https://justspeaktoit.com) bring your own keys or local transcription (This is very cheap - usually free with credits - compared to transcription app subscriptions), [Pasta](https://pasta-app.com) copy paste history with auto content categorisation - great if you use this as a substitute for remembering things, [Tally](https://tally-tracker.app) a habbit tracker that let's you go at any pace and take breaks
 
-Background-wise: Swift, TypeScript, Kotlin, GraphQL, Next.js, APIs, and platform engineering (not that specific technologies really matter anymore).
+
